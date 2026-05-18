@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "app/api/literature/route.js": { "maxDuration": 60 },
+    "app/api/hypothesis/route.js": { "maxDuration": 60 },
+    "app/api/molecular/route.js":  { "maxDuration": 60 },
+    "app/api/simulation/route.js": { "maxDuration": 60 },
+    "app/api/report/route.js":     { "maxDuration": 60 }
+  }
+}

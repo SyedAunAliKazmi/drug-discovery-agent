@@ -1,4 +1,4 @@
-import localFont from "next/font/local";
+/*import localFont from "next/font/local";
 import "./globals.css";
 
 const geistSans = localFont({
@@ -25,4 +25,31 @@ export default function RootLayout({ children }) {
       </body>
     </html>
   );
+} */
+
+/*import "./globals.css";
+
+export const metadata = {
+  title: "Multi-Agent Drug Discovery Assistant",
+  description: "AI-powered pharmaceutical research pipeline",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}*/
+import{Inter,JetBrains_Mono}from'next/font/google'
+import'./globals.css'
+const sans=Inter({subsets:['latin'],variable:'--font-sans',display:'swap'})
+const mono=JetBrains_Mono({subsets:['latin'],weight:['400','600'],variable:'--font-mono',display:'swap'})
+export const metadata={
+title:'Multi-Agent Drug Discovery Assistant | AI Pharmaceutical Research',
+description:'Five AI agents automate pharmaceutical drug discovery from PubMed literature to ADMET-scored drug candidates.',
+keywords:'drug discovery,AI agents,ADMET,ChEMBL,PubMed,UniProt,Gemini',
+}
+export default function RootLayout({children}){
+return(<html lang="en"className={`${sans.variable} ${mono.variable}`}><body>{children}</body></html>)
 }
